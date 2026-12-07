@@ -1,16 +1,53 @@
-# womensafety
+# Women Safety App & Security with SMS Alert
 
-A new Flutter project.
+## Project Overview
+Women Safety App is an Android application designed to improve women's safety and provide emergency assistance. It helps users send SOS alerts, share their location and contact guardians during emergencies.
 
-## Getting Started
+## Key Features
+- SOS Emergency Alert
+- GPS Location Tracking
+- SMS Notifications
+- Nearby Police Station Search
+- Complaint Management
+- Unsafe Zone Reporting
+- Emergency Helpline Services
+- Safety Awareness and Motivation
 
-This project is a starting point for a Flutter application.
+## Modules
+- Admin
+- User
+- Police
+- Women Safety Officer
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **App Development:** Flutter, Android Studio
+- **Web Technologies:** HTML, CSS, JavaScript, Bootstrap
+- **Backend:** Python, Django
+- **Database:** MySQL
+- **APIs:** Google Maps API, SMS Gateway API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Installation and Setup
+
+1. Clone the repository.
+2. Open the project in Android Studio.
+3. Run the following command:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Configure the required backend and API settings.
+5. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## GitHub Repository
+
+https://github.com/ramshira77-stack/Women-Safety-App-SMS-Alert
+
+## Author
+
+RAMSHEENA SHERIN K
